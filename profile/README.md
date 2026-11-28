@@ -6,10 +6,10 @@
 
 <br />
 
-<a href="https://www.hyrise.it"><img src="./assets/btn-website.svg" height="90" alt="Sito web hyrise.it" /></a>&nbsp;
-<a href="https://instagram.com/hyrise.it"><img src="./assets/btn-instagram.svg" height="90" alt="Instagram" /></a>&nbsp;
-<a href="https://www.tiktok.com/@hyrise.it"><img src="./assets/btn-tiktok.svg" height="90" alt="TikTok" /></a>&nbsp;
-<a href="https://t.me/HyriseIT"><img src="./assets/btn-telegram.svg" height="90" alt="Telegram" /></a>
+<a href="https://www.hyrise.it"><img src="./assets/btn-website.svg" height="76" alt="Sito web hyrise.it" /></a>&nbsp;
+<a href="https://instagram.com/hyrise.it"><img src="./assets/btn-instagram.svg" height="76" alt="Instagram" /></a>&nbsp;
+<a href="https://www.tiktok.com/@hyrise.it"><img src="./assets/btn-tiktok.svg" height="76" alt="TikTok" /></a>&nbsp;
+<a href="https://t.me/HyriseIT"><img src="./assets/btn-telegram.svg" height="76" alt="Telegram" /></a>
 
 <br /><br />
 
